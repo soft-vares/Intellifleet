@@ -1,0 +1,5 @@
+{
+  "name": "intellifleet-360",
+  "description": "A modern, mobile-first fleet management dashboard with real-time tracking and analytics.",
+  "requestFramePermissions": ["geolocation"]
+}
